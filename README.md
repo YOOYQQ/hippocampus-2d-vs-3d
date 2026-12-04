@@ -1,5 +1,7 @@
 # 2D vs 3D nnU-Net on MSD Hippocampus
 
+**Author:** Yousif Al-Qaysi, Baghdad, Iraq · <Teamng2023@Gmail.com>  
+Research interest: small-lesion detection in 3D medical image segmentation.
 A controlled comparison of nnU-Net's `2d` and `3d_fullres` configurations on the Medical Segmentation Decathlon Hippocampus task (anterior and posterior hippocampus in 3D MRI), with 5-fold cross-validation so that every case is evaluated once and the difference can be compared with fold-to-fold variation.
 
 This follows my 2D polyp-segmentation project ([kvasir-unet-ablation](https://github.com/YOOYQQ/kvasir-unet-ablation)) as a first step into 3D segmentation.
@@ -58,7 +60,7 @@ The 250-epoch schedule appears sufficient: in the fold 0 `3d_fullres` run the va
 
 - Look at the cases where `2d` beat `3d_fullres` and the cases below 0.80 Dice, to see whether failures share a cause (structure size, image quality, boundary between the two labels).
 - Lesion-level or surface-distance metrics (e.g. HD95) in addition to Dice.
-- A dataset with small lesions in 3D, the setting where the gap between 2D and 3D context should matter most.
+- A dataset with small lesions in 3D. Done as a separate project: [liver-small-tumours-nnunet](https://github.com/YOOYQQ/liver-small-tumours-nnunet) compares `3d_lowres` and `3d_fullres` on MSD Liver tumours with lesion-level evaluation by tumour size (5 folds, 853 tumours). At equal VRAM, full resolution detects 71% vs 43% of tumours under 10 mm, at the cost of more false positives and 8.7× slower inference.
 
 ## Repository structure
 
