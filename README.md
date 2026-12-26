@@ -2,6 +2,7 @@
 
 **Author:** Yousif Al-Qaysi, Baghdad, Iraq · <Teamng2023@Gmail.com>  
 Research interest: small-lesion detection in 3D medical image segmentation.
+
 A controlled comparison of nnU-Net's `2d` and `3d_fullres` configurations on the Medical Segmentation Decathlon Hippocampus task (anterior and posterior hippocampus in 3D MRI), with 5-fold cross-validation so that every case is evaluated once and the difference can be compared with fold-to-fold variation.
 
 This follows my 2D polyp-segmentation project ([kvasir-unet-ablation](https://github.com/YOOYQQ/kvasir-unet-ablation)) as a first step into 3D segmentation.
